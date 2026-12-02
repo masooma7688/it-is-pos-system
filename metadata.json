@@ -1,0 +1,6 @@
+{
+  "name": "DukaanPro POS — Pakistani Retail & Accounting",
+  "description": "Modern Point of Sale, inventory, customer khata, and accounting system tailored for Pakistani retail stores with PKR, JazzCash, and Easypaisa support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
